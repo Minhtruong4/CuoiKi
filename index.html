@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<title>Tây Du Ký – Hành Trình Thỉnh Kinh</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+body {font-family: "Lato", sans-serif; background-color: #F9F5E3;}
+.mySlides {display: none}
+
+/* Tây Du Ký vibe */
+.w3-top .w3-bar {background-color:#8B0000 !important; color:#D4AF37 !important;}
+.w3-bar .w3-button {color:#D4AF37 !important;}
+.w3-bar .w3-button:hover {background-color:#D4AF37 !important; color:#3B2F2F !important;}
+
+.w3-dropdown-content{background-color:#3B2F2F !important;}
+.w3-dropdown-content .w3-button{color:#D4AF37 !important;}
+.w3-dropdown-content .w3-button:hover{background-color:#D4AF37 !important;color:#3B2F2F !important;}
+
+#searchInput{
+  background-color:#F9F5E3;
+  border:2px solid #D4AF37;
+  color:#3B2F2F;
+}
+#searchInput::placeholder{color:#B79C5A;}
+
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-black w3-card">
+    <a class="w3-bar-item w3-button w3-padding-large"><b>TRANG CHỦ</b></a>
+    <a href="#band" class="w3-bar-item w3-button w3-padding-large w3-hide-small"><b>HÀNH TRÌNH</b></a>
+    <a href="#tour" class="w3-bar-item w3-button w3-padding-large w3-hide-small"><b>THỈNH KINH</b></a>
+    <a href="#contact" class="w3-bar-item w3-button w3-padding-large w3-hide-small"><b>LIÊN HỆ</b></a>
+    <div class="w3-dropdown-hover w3-hide-small">
+      <button class="w3-padding-large w3-button"><b>THÊM</b> <i class="fa fa-caret-down"></i></button>
+      <div class="w3-dropdown-content w3-bar-block w3-card-4">
+        <a href="#" class="w3-bar-item w3-button">Pháp Bảo</a>
+        <a href="#" class="w3-bar-item w3-button">Thiên Đình</a>
+        <a href="#" class="w3-bar-item w3-button">Yêu Quái</a>
+      </div>
+    </div>
+
+    <!-- Search -->
+    <div class="w3-right w3-hide-small" style="display:flex;align-items:center;">
+      <input id="searchInput" type="text" placeholder="Tìm pháp bảo..." class="w3-input" style="height:40px;margin-right:8px;width:160px;">
+      <a onclick="clearSearch()" class="w3-padding-large w3-hover-red"><i class="fa fa-search"></i></a>
+    </div>
+
+  </div>
+</div>
+
+<!-- Navbar on small screens -->
+<div id="navDemo" class="w3-bar-block w3-black w3-hide w3-hide-large w3-hide-medium w3-top" style="margin-top:46px">
+  <a href="#band" class="w3-bar-item w3-button w3-padding-large">HÀNH TRÌNH</a>
+  <a href="#tour" class="w3-bar-item w3-button w3-padding-large">THỈNH KINH</a>
+  <a href="#contact" class="w3-bar-item w3-button w3-padding-large">NHÂN VẬT</a>
+  <a href="#" class="w3-bar-item w3-button w3-padding-large">PHÁP BẢO</a>
+</div>
+
+<!-- Page content -->
+<div class="w3-content" style="max-width:2000px;margin-top:46px">
+
+  <!-- Slideshow Images -->
+  <div class="mySlides w3-display-container w3-center" style="display:none;">
+    <img src="https://i.imgur.com/4U8mKUk.jpg" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Hoa Quả Sơn</h3>
+      <p><b>Nơi sinh ra Tề Thiên Đại Thánh – vua khỉ Ngộ Không.</b></p>   
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center" style="display:none;">
+    <img src="https://i.imgur.com/Qm9d2yB.jpeg" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Thiên Đình</h3>
+      <p><b>Nơi Ngộ Không đại náo, đòi phong Tề Thiên Đại Thánh.</b></p>    
+    </div>
+  </div>
+
+  <div class="mySlides w3-display-container w3-center" style="display:block;">
+    <img src="https://i.imgur.com/SfzfCeY.jpeg" style="width:100%">
+    <div class="w3-display-bottommiddle w3-container w3-text-white w3-padding-32 w3-hide-small">
+      <h3>Tây Trúc</h3>
+      <p><b>Điểm đến cuối cùng – nơi chân kinh lưu giữ.</b></p>    
+    </div>
+  </div>
+
+  <!-- The Band Section -->
+  <div class="w3-container w3-content w3-center w3-padding-64" style="max-width:800px" id="band">
+    <h2 class="w3-wide">ĐOÀN THỈNH KINH</h2>
+    <p class="w3-opacity"><i>Đường tăng – Tôn Ngộ Không – Trư Bát Giới – Sa Tăng</i></p>
+    <p class="w3-justify">
+      Hành trình Tây Du là chuyến đi vượt qua 81 kiếp nạn để thỉnh chân kinh, cứu độ chúng sinh. 
+      Dẫn đầu là Đường Tam Tạng – người mang sứ mệnh hoằng pháp. Bên cạnh ông là ba đồ đệ trung thành: 
+      Tôn Ngộ Không thần thông quảng đại, Trư Bát Giới hài hước nhưng thật thà, và Sa Tăng bền bỉ, chịu khó.
+      Đoàn thỉnh kinh vượt núi cao, sông rộng, yêu ma quỷ quái… tạo nên câu chuyện bất hủ của văn hóa Á Đông.
+    </p>
+    <div class="w3-row w3-padding-32">
+      <div class="w3-third">
+        <p>Đường Tam Tạng</p>
+        <img src="/w3images/bandmember.jpg" class="w3-round" style="width:60%">
+      </div>
+      <div class="w3-third">
+        <p>Tôn Ngộ Không</p>
+        <img src="/w3images/bandmember.jpg" class="w3-round" style="width:60%">
+      </div>
+      <div class="w3-third">
+        <p>Trư Bát Giới</p>
+        <img src="/w3images/bandmember.jpg" class="w3-round" style="width:60%">
+      </div>
+    </div>
+  </div>
+  <!-- Tour Section (đổi thành "81 KIẾP NẠN") -->
+  <div class="w3-black" id="tour">
+    <div class="w3-container w3-content w3-padding-64" style="max-width:800px">
+      <h2 class="w3-wide w3-center">81 KIẾP NẠN</h2>
+      <p class="w3-opacity w3-center"><i>Những thử thách trên đường thỉnh kinh</i></p>
+      <br>
+
+      <ul class="w3-ul w3-border w3-white w3-text-grey">
+        <li class="w3-padding">Hỏa Diệm Sơn <span class="w3-tag w3-red w3-margin-left">Nguy hiểm</span></li>
+        <li class="w3-padding">Nữ Nhi Quốc <span class="w3-tag w3-green w3-margin-left">Đặc biệt</span></li>
+        <li class="w3-padding">Bạch Cốt Tinh <span class="w3-tag w3-yellow w3-margin-left">Yêu quái</span></li>
+      </ul>
+
+      <div class="w3-row-padding w3-padding-32" style="margin:0 -16px">
+        <div class="w3-third w3-margin-bottom">
+          <img src="https://i.imgur.com/nJn21XB.jpeg" style="width:100%" class="w3-hover-opacity" alt="Hỏa Diệm Sơn">
+          <div class="w3-container w3-white">
+            <p><b>Hỏa Diệm Sơn</b></p>
+            <p>Nơi sức nóng thiêu đốt cả trời đất – chỉ có quạt Ba Tiêu mới dập được.</p>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img src="https://i.imgur.com/ApHXXsh.jpeg" style="width:100%" class="w3-hover-opacity" alt="Nữ Nhi Quốc">
+          <div class="w3-container w3-white">
+            <p><b>Nữ Nhi Quốc</b></p>
+            <p>Vương quốc chỉ toàn nữ giới – nơi Tam Tạng gặp kiếp nạn tình duyên.</p>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom">
+          <img src="https://i.imgur.com/8jVZtHb.jpeg" style="width:100%" class="w3-hover-opacity" alt="Bạch Cốt Tinh">
+          <div class="w3-container w3-white">
+            <p><b>Bạch Cốt Tinh</b></p>
+            <p>Yêu nữ biến hóa ba lần để hãm hại thầy trò Đường Tăng.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section (đổi thành "LIÊN HỆ THIÊN ĐÌNH") -->
+  <div class="w3-container w3-content w3-padding-64" style="max-width:800px" id="contact">
+    <h2 class="w3-wide w3-center">LIÊN HỆ THIÊN ĐÌNH</h2>
+    <p class="w3-opacity w3-center"><i>Báo cáo yêu quái – xin pháp bảo – cầu phúc</i></p>
+    <div class="w3-row w3-padding-32">
+
+      <div class="w3-col m6">
+        <div class="w3-large w3-margin-bottom">
+          <i class="fa fa-map-marker fa-fw w3-margin-right"></i> Nam Thiên Môn<br>
+          <i class="fa fa-phone fa-fw w3-margin-right"></i> +86 888-888<br>
+          <i class="fa fa-envelope fa-fw w3-margin-right"></i> thientinh@gmail.com<br>
+        </div>
+      </div>
+
+      <div class="w3-col m6">
+        <form action="/action_page.php" target="_blank">
+          <input class="w3-input w3-border" type="text" placeholder="Tên pháp hiệu" required>
+          <input class="w3-input w3-section w3-border" type="text" placeholder="Lời thỉnh cầu" required>
+          <button class="w3-button w3-black w3-section w3-right" type="submit">GỬI LÊN NGỌC HOÀNG</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="w3-container w3-padding-64 w3-center w3-opacity w3-light-grey">
+  <p class="w3-medium">Trang Web Chủ Đề Tây Du Ký – Tạo bởi bạn</p>
+</footer>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("navDemo");
+  if (x.className.indexOf("w3-show") == -1) {
+    x.className += " w3-show";
+  } else { 
+    x.className = x.className.replace(" w3-show", "");
+  }
+}
+
+function clearSearch(){
+  document.getElementById("searchInput").value = "";
+}
+</script>
+
+</body>
+</html>
